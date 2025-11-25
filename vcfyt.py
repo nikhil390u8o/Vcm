@@ -8,12 +8,12 @@ import os
 
 # --- CONFIGURATION ---
 # Replace these with your own values
-API_ID = 12345678  # Your API ID from my.telegram.org
-API_HASH = "your_api_hash_here"  # Your API Hash
-STRING_SESSION = "your_long_string_session_here"  # From a session generator
+API_ID = 20898349  # Your API ID from my.telegram.org
+API_HASH = "9fdb830d1e435b785f536247f49e7d87"  # Your API Hash
+STRING_SESSION = "BQE-4i0ATEUTJrONIEvASz7hl-HPfSFLJkDK7DX2YsoLr1j_nkqqGxDGEsyeL-RlRmThTd2-E-F7475AkGhL1Fo6FTrwhKi0ySJ51ZKRpmsAj2vPYQ6b73jBTcGK21jpTC6O3o2CvA3tIRzVno_nhmV838DGkpvf06XjZtqZzabAC1cVETWLiCDoOG1zYsbqQWcqFzA-MNmXJdTQKvWEevaFdjWyZuaFlP0X9HW40qJCB1hxXZe5yjeEODiTMyQRCzpOs1ac1A-zQA56zRoYUFvGUVEq2LGsgXxQNbvQAGz5-rvgdBjDq-0_8s_dLqR7lnWDU-Rv71qjF2azR2dhsnpAtoVnHgAAAAHKarFXAA"  # From a session generator
 
 # The chat where you want to run the booster
-TARGET_CHAT_ID = -1001234567890  # MUST be an integer (e.g., -100...)
+TARGET_CHAT_ID = -1002564592666  # MUST be an integer (e.g., -100...)
 
 # FFmpeg command for boosting volume
 # "volume=2.0" means 200% volume. Change as needed.
